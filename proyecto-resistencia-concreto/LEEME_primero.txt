@@ -1,0 +1,17 @@
+COMO ABRIR LA PAGINA
+
+1. Instalar Python desde python.org (marcar la casilla "Add Python to PATH"). Si ya lo tienes, salta este paso.
+2. Descomprimir este ZIP: clic derecho > Extraer todo.
+3. Entrar a la carpeta y dar doble clic en:
+   - Windows: instalar_y_abrir.bat
+   - Mac: instalar_y_abrir_mac.command (si el Mac no lo deja abrir: clic derecho > Abrir)
+   La primera vez tarda unos minutos instalando librerias.
+4. Se abre la pagina en el navegador. Para cerrarla, cerrar la ventana negra (la terminal).
+
+Desde Visual Studio Code, con el entorno .venv activado:
+   streamlit run main.py
+
+Archivos: main.py (la pagina), concreto_limpio.csv (1.005 ensayos limpios),
+requirements.txt (librerias).
+Fuente de los datos: I-Cheng Yeh, Concrete Compressive Strength, UCI Machine Learning
+Repository, DOI 10.24432/C5PK67, CC BY 4.0.
